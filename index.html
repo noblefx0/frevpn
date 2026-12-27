@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>5 free VPNs | Noßle◈</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&display=swap">
+    <style>
+        :root {
+            --blue: #2563eb;
+            --bg: #e9f0ff;
+            --card: #fff;
+            --ink: #10203f;
+            --muted: #536283;
+            color-scheme: light
+        }
+
+        @media (prefers-color-scheme:dark) {
+            :root {
+                --bg: #0d1730;
+                --card: #152344;
+                --ink: #eef3ff;
+                --muted: #a8b6d8;
+                color-scheme: dark
+            }
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--ink);
+            font: 16px/1.5 system-ui, sans-serif
+        }
+
+        header {
+            background: var(--blue);
+            color: #fff;
+            padding: 28px 20px 64px
+        }
+
+        .wrap {
+            max-width: 520px;
+            margin: auto
+        }
+
+        h1 {
+            font-size: 2.3rem;
+            line-height: 1.1;
+            margin: 32px 0 8px
+        }
+
+        main {
+            padding: 0 20px 40px;
+            margin-top: -36px
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 14px;
+            padding: 20px;
+            margin-bottom: 14px
+        }
+
+        h2 {
+            font-size: 1.05rem;
+            margin: 0 0 10px
+        }
+
+        input,
+        button {
+            font: inherit;
+            padding: 12px;
+            border-radius: 8px;
+            border: 1px solid var(--blue);
+            width: 100%
+        }
+
+        input {
+            background: transparent;
+            color: var(--ink)
+        }
+
+        button {
+            background: var(--blue);
+            color: #fff;
+            margin-top: 10px;
+            cursor: pointer
+        }
+
+        button.ghost {
+            background: transparent;
+            color: var(--ink)
+        }
+
+        .locked {
+            color: var(--muted);
+            border: 2px dashed var(--blue);
+            border-radius: 14px;
+            padding: 24px;
+            text-align: center
+        }
+
+        a {
+            color: inherit;
+            font-weight: 600
+        }
+
+        .bar {
+            height: 8px;
+            background: #ffffff40;
+            border-radius: 8px;
+            margin-top: 8px;
+            overflow: hidden
+        }
+
+        .bar i {
+            display: block;
+            height: 100%;
+            width: 0;
+            background: #fff;
+            transition: width .3s
+        }
+
+        .card.done {
+            box-shadow: inset 4px 0 0 var(--blue)
+        }
+
+        #msg {
+            margin: 8px 0 0;
+            color: var(--muted)
+        }
+
+        #msg:empty {
+            display: none
+        }
+
+        #list p {
+            margin: 0;
+            padding: 12px 0;
+            border-top: 1px solid #2563eb33
+        }
+
+        input:focus-visible,
+        button:focus-visible,
+        a:focus-visible {
+            outline: 3px solid #60a5fa;
+            outline-offset: 2px
+        }
+
+        @media (prefers-reduced-motion:reduce) {
+            .bar i {
+                transition: none
+            }
+        }
+
+        /* dark theme */
+        :root {
+            --blue: #c6a6ff;
+            --bg: #0b0a10;
+            --card: #15131d;
+            --ink: #f1eefa;
+            --muted: #9d98ae;
+            color-scheme: dark
+        }
+
+        body {
+            background: radial-gradient(circle at 50% 0, #2a1d4a 0, transparent 420px), linear-gradient(#ffffff08 1px, transparent 1px) 0 0/100% 32px, linear-gradient(90deg, #ffffff08 1px, transparent 1px) 0 0/32px 100%, var(--bg);
+            min-height: 100vh
+        }
+
+        header {
+            background: none;
+            color: var(--ink);
+            padding-top: 18px
+        }
+
+        header strong {
+            display: block;
+            padding-bottom: 14px;
+            border-bottom: 1px solid #ffffff1c
+        }
+
+        h1 {
+            font-family: 'Space Grotesk', system-ui, sans-serif;
+            font-size: 2.7rem;
+            letter-spacing: -.03em;
+            margin-top: 40px
+        }
+
+        .card {
+            border: 1px solid #ffffff17
+        }
+
+        input,
+        button {
+            border-color: #c6a6ff66
+        }
+
+        button {
+            color: #160d2b;
+            font-weight: 700
+        }
+
+        button:hover {
+            filter: brightness(1.1)
+        }
+
+        button.ghost {
+            color: var(--ink)
+        }
+
+        .bar {
+            background: #ffffff1c
+        }
+
+        .bar i {
+            background: var(--blue);
+            box-shadow: 0 0 12px var(--blue)
+        }
+
+        .locked {
+            border-color: #c6a6ff55
+        }
+
+        #list p {
+            border-color: #ffffff17
+        }
+
+        .sec {
+            margin: 48px 0 16px;
+            font-size: 1.4rem
+        }
+
+        .vpn {
+            padding: 24px;
+            margin-bottom: 28px
+        }
+
+        .vpn h3 {
+            margin: 0;
+            font-size: 1.3rem
+        }
+
+        .vpn p {
+            color: var(--muted)
+        }
+
+        .vpn a {
+            color: var(--blue)
+        }
+
+        .top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 14px
+        }
+
+        .tag {
+            font-size: .8rem;
+            color: var(--blue);
+            border: 1px solid #c6a6ff55;
+            border-radius: 99px;
+            padding: 3px 10px
+        }
+
+        .top b {
+            font-size: 1.6rem;
+            color: var(--blue)
+        }
+
+        .vpn ul {
+            list-style: none;
+            padding: 0
+        }
+
+        .vpn li {
+            margin: 10px 0
+        }
+
+        .vpn li::before {
+            content: "✓";
+            color: var(--blue);
+            margin-right: 10px
+        }
+
+        .vpn .know {
+            background: #ffffff0a;
+            border-radius: 8px;
+            padding: 12px;
+            font-size: .9rem
+        }
+
+        .btns {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px
+        }
+
+        .btns button {
+            margin: 0
+        }
+
+        .vpn a.get {
+            background: var(--blue);
+            color: #160d2b;
+            border-radius: 8px;
+            padding: 12px;
+            text-align: center;
+            text-decoration: none
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="wrap">
+            <strong>Noßle◈</strong>
+            <h1>5 free VPNs,<br>two quick steps</h1>
+            <div id="count">0 of 2 done</div>
+            <div class="bar"><i id="fill"></i></div>
+        </div>
+    </header>
+    <main>
+        <div class="wrap">
+            <section class="card">
+                <h2>1. Paste the X post link</h2>
+                <input id="link" type="url" placeholder="https://x.com/0xnbl/status/..." aria-label="X post link">
+                <button id="check">Check link</button>
+                <p id="msg" role="status"></p>
+            </section>
+            <section class="card">
+                <h2>2. Follow @0xnbl (optional)</h2>
+                <button id="follow">Follow on X</button>
+                <button id="skip" class="ghost">Skip</button>
+            </section>
+            <div class="locked" id="locked">🔒 your 5 VPNs will show here</div>
+            <div id="list" hidden>
+                <h2 class="sec">Your 5 VPNs</h2>
+                <article class="card vpn">
+                    <div class="top"><span class="tag">Many devices</span><b>10 GB</b></div>
+                    <h3>PrivadoVPN</h3>
+                    <p>Best for: Covering several devices</p>
+                    <ul>
+                        <li>10 GB a month</li>
+                        <li>Unlimited devices</li>
+                        <li>Several countries to pick from</li>
+                    </ul>
+                    <p class="know"><strong>Know this:</strong> You need a verified email.</p>
+                    <div class="btns"><a class="get" href="https://privadovpn.com" target="_blank" rel="noopener">Get
+                            PrivadoVPN</a><button class="ghost copy" data-url="https://privadovpn.com">Copy
+                            link</button></div>
+                </article>
+                <article class="card vpn">
+                    <div class="top"><span class="tag">Non-profit</span><b>$0</b></div>
+                    <h3>RiseupVPN</h3>
+                    <p>Best for: Zero sign-up</p>
+                    <ul>
+                        <li>No account needed</li>
+                        <li>Open source</li>
+                        <li>Funded by donations</li>
+                    </ul>
+                    <p class="know"><strong>Know this:</strong> Get it from riseup.net or a trusted app store.</p>
+                    <div class="btns"><a class="get" href="https://riseup.net/en/vpn" target="_blank" rel="noopener">Get
+                            RiseupVPN</a><button class="ghost copy" data-url="https://riseup.net/en/vpn">Copy
+                            link</button></div>
+                </article>
+                <article class="card vpn">
+                    <div class="top"><span class="tag">Unofficial app</span><b>50 GB</b></div>
+                    <h3>Arman VPN</h3>
+                    <p>Best for: People comfortable with GitHub apps</p>
+                    <ul>
+                        <li>50 GB a month per Firefox account</li>
+                        <li>Choose your country</li>
+                        <li>Split tunneling</li>
+                    </ul>
+                    <p class="know"><strong>Know this:</strong> It isn’t made or endorsed by Mozilla. You sign in with
+                        your Firefox account in a third-party app, so use it at your own risk.</p>
+                    <div class="btns"><a class="get" href="https://github.com/armanlife/arman-vpn-client"
+                            target="_blank" rel="noopener">Get Arman VPN</a><button class="ghost copy"
+                            data-url="https://github.com/armanlife/arman-vpn-client">Copy link</button></div>
+                </article>
+                <article class="card vpn">
+                    <div class="top"><span class="tag">No data cap</span><b>Unlimited</b></div>
+                    <h3>Proton VPN</h3>
+                    <p>Best for: Everyday browsing</p>
+                    <ul>
+                        <li>Unlimited data</li>
+                        <li>No ads</li>
+                        <li>Independently audited no-logs policy</li>
+                    </ul>
+                    <p class="know"><strong>Know this:</strong> The free plan covers one device.</p>
+                    <div class="btns"><a class="get" href="https://protonvpn.com" target="_blank" rel="noopener">Get
+                            Proton VPN</a><button class="ghost copy" data-url="https://protonvpn.com">Copy link</button>
+                    </div>
+                </article>
+                <article class="card vpn">
+                    <div class="top"><span class="tag">Fast setup</span><b>$0</b></div>
+                    <h3>1.1.1.1 + WARP</h3>
+                    <p>Best for: One-tap privacy</p>
+                    <ul>
+                        <li>Free with no account</li>
+                        <li>Encrypts your connection</li>
+                        <li>Phone and desktop apps</li>
+                    </ul>
+                    <p class="know"><strong>Know this:</strong> You can’t choose a country.</p>
+                    <div class="btns"><a class="get" href="https://one.one.one.one" target="_blank" rel="noopener">Get
+                            1.1.1.1 + WARP</a><button class="ghost copy" data-url="https://one.one.one.one">Copy
+                            link</button></div>
+                </article>
+                <h2 class="sec">Before you pick one</h2>
+                <p>Free plans change, so check the limits on the official site.</p>
+                <p>Download only from the official site or your app store.</p>
+                <p>A VPN hides your IP from websites, but it doesn’t make you anonymous or stop phishing links.</p>
+            </div>
+        </div>
+    </main>
+    <script>
+        const $ = id => document.getElementById(id);
+        let linkDone = false, followDone = false;
+        function update() {
+            $('count').textContent = (linkDone + followDone) + ' of 2 done';
+            $('list').hidden = !(linkDone && followDone);
+            $('locked').hidden = linkDone && followDone;
+            $('fill').style.width = (linkDone + followDone) * 50 + '%';
+            $('link').closest('section').classList.toggle('done', linkDone);
+            $('skip').closest('section').classList.toggle('done', followDone);
+        }
+        const POST_ID = '1718820910599059993';
+        $('check').onclick = () => {
+            const m = $('link').value.trim().match(/^https:\/\/(?:www\.)?(?:x|twitter)\.com\/0xnbl\/status\/(\d+)(?:[\/?#]|$)/i);
+            linkDone = !!m && m[1] === POST_ID;
+            $('msg').textContent = linkDone ? '✓ link accepted' : 'that’s not the right post. copy the link from my post';
+            update();
+        };
+        $('follow').onclick = () => { window.open('https://x.com/0xnbl', '_blank', 'noopener'); followDone = true; update(); };
+        $('skip').onclick = () => { followDone = true; update(); };
+        document.querySelectorAll('.copy').forEach(b => b.onclick = async () => {
+            try { await navigator.clipboard.writeText(b.dataset.url); b.textContent = 'Copied'; }
+            catch { b.textContent = 'Couldn’t copy'; }
+        });
+    </script>
+</body>
+
+</html>
