@@ -431,7 +431,7 @@
             $('link').closest('section').classList.toggle('done', linkDone);
             $('skip').closest('section').classList.toggle('done', followDone);
         }
-        const POST_ID = '1718820910599059993';
+        const POST_ID = '2137450080978207143';
         $('check').onclick = () => {
             const m = $('link').value.trim().match(/^https:\/\/(?:www\.)?(?:x|twitter)\.com\/0xnbl\/status\/(\d+)(?:[\/?#]|$)/i);
             linkDone = !!m && m[1] === POST_ID;
